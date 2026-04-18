@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI Variable", "Segoe UI", "Inter", system-ui, sans-serif;
+  --color-brand-green: #10b981;
+  --color-brand-dark: #064e3b;
+  --color-brand-light: #18181b;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-[#050505] text-zinc-100 selection:bg-brand-green/20 selection:text-brand-green;
+  }
+}
